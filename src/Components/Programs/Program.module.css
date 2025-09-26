@@ -1,0 +1,68 @@
+
+.container {
+  background-color: rgb(254, 224, 197);  /* set background here */
+  padding: 80px 20px; /* adjust padding for spacing */
+}
+
+.programsWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* spacing between images */
+  padding: 160px;
+  background-color: rgb(254, 224, 197);
+}
+
+.programs img {
+  width: 200px;
+  height: auto;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+   position: relative; 
+   display: block;
+}
+
+.programs {
+  position: relative; /* NEW: makes .caption stay on the image */
+  display: inline-block;
+}
+.programs:hover .caption {
+  opacity: 1;      /* show on hover */
+  transform: scale(1.05);
+}
+
+
+.programs img:hover {
+  transform: scale(1.05); 
+  /* zoom effect on hover */
+  
+
+}
+.caption {
+  border-radius: 5px;
+  position: absolute;
+  top: 50%;          /* move to vertical center */
+  left: 50%;  
+  right:50%;       /* move to horizontal center */
+  transform: translate(-50%, -50%); /* perfect centering */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;  /* hidden by default */
+  transition: opacity 0.3s ease, transform 0.3s ease; /* smooth effect */
+}
+
+.caption img{  
+  width:30px;
+  /* margin-bottom:10px; */
+}
+.caption img:hover{
+  transform: scale(1.05);
+}
+.caption:hover{
+ transform: scale(1.05);
+}

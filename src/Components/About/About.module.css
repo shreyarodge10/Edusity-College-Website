@@ -1,0 +1,72 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* padding: 4rem 2rem; */
+  background-color:rgb(254, 224, 197);
+  gap: 2rem;
+  overflow: hidden; /* ensures hover effects stay contained */
+  padding-bottom: 8rem;
+}
+
+/* Left section: image + play icon */
+.aboutLeft, .aboutRight {
+  flex: 1;
+  position: relative;
+}
+
+/* Image effect: slight scale on hover with smooth transition */
+.aboutImg {
+  width: 80%;            /* smaller width (adjust as needed) */
+  max-width: 300px;      /* prevent it from getting too large */
+  border-radius: 12px;
+  transition: transform 0.5s ease, filter 0.5s ease;
+  display: block;
+  margin: 0 auto;        /* center the image in its container */
+}
+
+.aboutImg:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+
+/* Play icon effect */
+.playIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.playIcon:hover {
+  transform: translate(-50%, -50%) scale(1.2);
+  filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
+}
+
+/* Right section: heading and paragraph */
+.aboutRight h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.aboutRight h3:hover {
+  transform: translateY(-3px);
+  color: #a79f9f;
+}
+
+.aboutRight p {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  line-height: 1.6;
+  color: #555;
+  transition: transform 0.5s ease, opacity 0.3s ease;
+}
+
+.aboutRight p:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
